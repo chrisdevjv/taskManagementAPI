@@ -7,6 +7,9 @@ import java.util.List;
 @Entity(name = "tb_schedule")
 public class Schedule {
 
+    @Id
+    private int id;
+
     private String userName;
 
     @OneToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)

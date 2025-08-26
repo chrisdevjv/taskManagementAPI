@@ -26,9 +26,9 @@ public class Task {
     LocalDateTime taskDate = LocalDateTime.of(2025, 8, 25, 22, 30, 0);
 
     // Formata a data e hora para um padrão específico
-    DateTimeFormatter formato = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss");
+
     @Column
-    String formattedTaskDate = dataHoraAtual.format(formato);
+    String formattedTaskDate = dataHoraAtual.format(DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss"));
 
     public Long getId() {
         return id;
